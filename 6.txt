@@ -1,0 +1,12 @@
+text
+Vitaj v leveli 6. Vlny prichádzajú zhora, vyhýbaj sa im.
+bloky
+start: po štarte
+2:opakuj 2x
+1:doľava
+1:doprava
+level
+aaa..
+aaaa.
+....a
+...aa

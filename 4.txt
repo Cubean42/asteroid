@@ -1,0 +1,15 @@
+text
+Vitaj v leveli 4. Vlny prichádzajú zhora, vyhýbaj sa im.
+bloky
+start: po štarte
+4:doľava
+4:doprava
+level
+aaa..
+aaaa.
+....a
+...aa
+..aaa
+.aaaa
+a....
+aa...

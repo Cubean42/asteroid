@@ -1,0 +1,9 @@
+text
+Vitaj v leveli 2. Vlny prichádzajú zhora, vyhýbaj sa im.
+bloky
+start: po štarte
+1:doľava
+1:doprava
+level
+..a..
+..a..

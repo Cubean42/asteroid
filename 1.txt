@@ -1,0 +1,11 @@
+text
+Vitaj v leveli 1. Ovládaš raketu, na ktorú prichádzajú zhora vlny asteroidov. Vyhýbaj sa im. 
+
+Level si vieš odskúšať ovládaním šípkami, ak chceš prejsť do ďalšieho levelu tak musíš úroveň správne naprogramovať.
+
+Veľa šťastia!
+bloky
+start: po štarte
+1:doľava
+level
+..a..

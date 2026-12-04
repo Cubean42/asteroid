@@ -1,0 +1,9 @@
+text
+Vitaj v leveli 5. Nový blok opakuj zopakuje akcie vovnútri
+bloky
+start: po štarte
+1:opakuj 2x
+1:doprava
+level
+..a..
+...a.

@@ -1,0 +1,10 @@
+text
+Vitaj v leveli 3. Vlny prichádzajú zhora, vyhýbaj sa im.
+bloky
+start: po štarte
+2:doľava
+2:doprava
+level
+..a..
+aaaa.
+....a

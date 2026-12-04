@@ -1,0 +1,17 @@
+text
+Vitaj v leveli 7. Vlny prichádzajú zhora, vyhýbaj sa im.
+bloky
+start: po štarte
+2:opakuj 2x
+1:opakuj 4x
+1:doľava
+2:doprava
+level
+aaa..
+aaaa.
+....a
+...aa
+..aaa
+.aaaa
+a....
+aa...
