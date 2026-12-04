@@ -2,4 +2,6 @@ Učebný program bude učiť žiakov cykly za pomoci gamifikácie tohto konceptu
 
 Ovládanie programu sa bude vykonávať pomocou “click-and-drag”, čiže ovládanie myšou. Na lepšie pochopenie problému, popri vizualizácií levelu na kraji rozhrania si žiaci môžu level sami zahrať pomocou klávesnice (šípok). 
 
- 
+Program je rozdelený na 3 časti - na pravej časti obrazovky je raketa na ktorú padajú asteroidy, vidno aj nasledujúce vlny asteroidov. Naľavo hore je zóna, kde sa nachádzajú použiteľné bloky, ktoré sa dajú do seba zapojiť vo veľkej zóne pod ňou. 
+
+Link na GitHub: https://github.com/Cubean42/asteroid 
